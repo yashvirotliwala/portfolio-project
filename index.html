@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>portfolio</title>
+  
+  <!-- logo -->
+  <link rel="icon" href="./assests/images/yashvi-main.png">
+
+  <!-- remix-icon -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <!-- font-awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- animation link -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- bootstarp link -->
+  <link rel="stylesheet" href="./assests/css/bootstrap.min.css">
+
+  <!-- style&media link -->
+  <link rel="stylesheet" href="./assests/css/style.css">
+
+  <!-- swiperslider link -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="./assests/css/media.css">
+
+  <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css'>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+
+
+<!-- body-section -->
+
+<body data-bs-spy="scroll" data-bs-target=".nav-list" data-bs-offset="100" tabindex="0">
+
+
+  <!-- header-section -->
+  <header class="bg-black position-sticky top-0 z-3">
+    <nav class="navbar navbar-expand-lg px-2 ">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img src="./assests/images/YASHVI-LOGO.png" alt="logo" width="80px" height="60px">
+        </a>
+
+        <div class="collapse nav-list navbar-collapse flex-grow-0" id="navbarSupportedContent">
+          <ul class="navbar-nav  mb-2 mb-lg-0 d-flex  gap-3">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#hero">HOME</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#about">ABOUT</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#education">EDUCATION</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#portfolio">PORTFOLIO</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#reviews">CLIENTS</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#contact">CONTACT</a>
+            </li>
+          </ul>
+        </div>
+        <div class="icons">
+          <span>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+              aria-label="Toggle navigation">
+              <span class="MENU">
+                <img src="./assests/images/menu.png" alt="">
+              </span>
+            </button>
+          </span>
+          <span class="twitter">
+            <i class="ri-twitter-fill fs-4 fa-twitter"></i>
+          </span>
+          <span class="facebook">
+            <i class="ri-facebook-fill fs-4 fa-facebook-f"></i>
+          </span>
+          <span class="linkdin">
+            <i class="ri-linkedin-fill fs-4 fa-google"></i>
+          </span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- hero-section -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="OPPO ">
+
+        <p class="fs-3 fw-semibold">Welcome</p>
+        <div class="display-2 fw-bold typewriter"><span class="text-center">I'm</span> <span class="text-center">Yashvi
+            Rotliwala</span> </div>
+        <h2 class="subtitle"></h2>
+        <p class="mb-4 fs-5 fw-medium">based in Gujarat,India.</p>
+        <a href="#contact" class="btn btn-outline-success fs-6">Hire Me</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- aboutme-section -->
+  <section class="about-section my-5" id="about">
+    <div class="container">
+      <div class="position-relative d-flex flex-column justify-content-center align-items-center mb-5 ">
+        <h2 class="text display-1 text-light mb-0 opacity-4 fw-bold text-center" data-aos="fade-up"
+          data-aos-duration="1500" data-aos-easing="linear">
+          ABOUT ME
+        </h2>
+        <p class="text-36 h2 position-absolute  mb-0" data-aos="fade-up" data-aos-duration="2000"
+          data-aos-easing="linear">
+          Know Me More
+
+          <span class="heading-separator-line border-bottom border-3 border-primary d-block mx-auto"></span>
+        </p>
+      </div>
+
+      <div class="row gy-5">
+        <div class="col-lg-7 col-12">
+          <h2 class="mb-3 fw-bold">I'm
+            <span class="text-primary">Yashvi Rotliwala ,</span>
+            a web developer
+          </h2>
+          <p class="text-black fs-6">Hi, I'm Yashvi Rotliwala, a passionate and detail-oriented web developer dedicated
+            to crafting responsive, user-friendly, and visually appealing websites. With a strong foundation in
+            front-end and back-end technologies, I specialize in <span class="fw-bolder"> HTML , CSS ,
+              RESPONSIVE-WEBDESIGN</span>. I enjoy writing clean, efficient code and continuously learning new tools and
+            trends in web development. </p>
+          <p class="text-black fs-6">
+            I started my journey in web development with a curiosity to learn how websites are built, and over time, it
+            has grown into a strong interest and career path. I enjoy solving problems through code, learning new tools,
+            and turning ideas into real, working websites.
+          </p>
+        </div>
+        <div class="col-lg-5 col-12">
+          <div class="ps-lg-5">
+            <ul class="list-unstyled">
+              <li><span class="me-2 fw-600 text-black">Name:</span>Yashvi Rotliwala</li>
+              <hr>
+              <li><span class="me-2 fw-600 text-black">Email:</span><span
+                  class="text-primary">yashvirotliwala26@gmail.com</span></li>
+              <hr>
+              <li><span class="me-2 fw-600 text-black">Age:</span>19</li>
+              <hr>
+              <li><span class="me-2 fw-600 text-black">From:</span>Gujrat,India</li>
+              <hr>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- summary-section -->
+  <section class="summary-section my-5" id=" cation">
+    <div class="container">
+      <div class="position-relative d-flex flex-column justify-content-center align-items-center">
+        <h2 class="text display-1 text-light mb-0 opacity-4 fw-bold text-center" data-aos="fade-up"
+          data-aos-duration="1500" data-aos-easing="linear">
+          SUMMARY
+        </h2>
+        <p class="text-36 h2 position-absolute  mb-0" data-aos="fade-up" data-aos-duration="2000"
+          data-aos-easing="linear">
+          Education
+
+          <span class="heading-separator-line border-bottom border-3 border-primary d-block mx-auto"></span>
+        </p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="text-24 fw-bolder mb-4">
+          My Education
+        </div>
+        <div class="row ">
+          <div class="col-xl-6 col-12 ">
+            <div class="bg-white border rounded p-4 mb-4">
+              <p class="badge bg-primary fs-6 fw-400">2022-2024</p>
+              <h3 class="fs-5 fw-normal">Higher Secondary Education</h3>
+              <p class="text-danger fs-5">Experimental school</p>
+              <p class="mb-0 fs-6 fw-normal">Completed Higher Secondary Certificate with a strong academic foundation
+                from Experimental School.
+                Focused on core subjects and critical thinking skills.</p>
+            </div>
+            <div class="bg-white border rounded p-4 mb-4">
+              <p class="badge bg-primary fs-6 fw-400">2024-2026</p>
+              <h3 class="fs-5 fw-normal">Bachelor of Computer Applications</h3>
+              <p class="text-danger fs-5">Veer Narmad South Gujrat University</p>
+              <p class="mb-0 fs-6 fw-normal">Pursuing Bachelor of Computer Applications at Veer Narmad South Gujarat
+                University, focusing on programming and IT fundamentals.</p>
+            </div>
+            <div class="bg-white border rounded p-4 mb-4">
+              <p class="badge bg-primary fs-6 fw-400">2025-2027</p>
+              <h3 class="fs-5 fw-normal">Full Stack Development</h3>
+              <p class="text-danger fs-5">Red & White Multimedia Institute</p>
+              <p class="mb-0 fs-6 fw-normal">Currently pursuing a practical, project-based program focused on frontend
+                and backend technologies including HTML, CSS, JavaScript, React. Gaining hands-on experience in building
+                dynamic, full stack web applications.</p>
+            </div>
+          </div>
+          <div class="col-xl-6 col-12 d-flex justify-content-center">
+            <div class="edu-img d-flex justify-content-center" data-aos="fade-up" data-aos-duration="1500"
+              data-aos-easing="linear">
+              <img src="./assests/images/EDUCATION-IMG.webp" class="edu-img rounded-2" alt="Education-img" height="700">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="skills">
+          <h2 class="text-2 fw-bolder my-4">My Skills</h2>
+        </div>
+        <div class="col-md-6 col-12">
+          <p class="mt-2 fs-5 fw-medium text-dark">HTML
+            <span class="float-end">75%</span>
+          </p>
+          <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75"
+            aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 75%"></div>
+          </div>
+
+          <p class="mt-2 fs-5 fw-medium text-dark">CSS
+            <span class="float-end">65%</span>
+          </p>
+          <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="65"
+            aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 65%"></div>
+          </div>
+
+          <p class="mt-2 fs-5 fw-medium text-dark">Responsive-Webdesign
+            <span class="float-end">70%</span>
+          </p>
+          <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75"
+            aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 70%"></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-12">
+          <p class="mt-2 fs-5 fw-medium text-dark">JavaScript
+            <span class="float-end">25%</span>
+          </p>
+          <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75"
+            aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 25%"></div>
+          </div>
+
+          <p class="mt-2 fs-5 fw-medium text-dark">Bootstrap
+            <span class="float-end">75%</span>
+          </p>
+          <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75"
+            aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 75%"></div>
+          </div>
+
+          <p class="mt-2 fs-5 fw-medium text-dark">Typography
+            <span class="float-end">65%</span>
+          </p>
+          <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75"
+            aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 70%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- portfolio-section -->
+  <section class="portfolio my-5" id="portfolio">
+    <div class="container">
+      <div class="position-relative d-flex flex-column justify-content-center align-items-center mb-5">
+        <h2 class="text display-1 mt-5 text-light mb-0 opacity-4 fw-bold text-center" data-aos="fade-up"
+          data-aos-duration="1500" data-aos-easing="linear">
+          PORTFOLIO
+        </h2>
+        <p class="text-36 h2 position-absolute mt-5 mb-0" data-aos="fade-up" data-aos-duration="2000"
+          data-aos-easing="linear">
+          My Work
+          <span class="heading-separator-line border-bottom border-3 border-primary d-block mx-auto"></span>
+        </p>
+      </div>
+    </div>
+    <div class="container my-5">
+
+      <div class="row gx-3 gy-3">
+        <div class="col-lg-6 mb-4">
+          <div class="portfolio-item position-relative">
+            <div class="portfolio-img rounded position-relative">
+              <a href="./assests/images/wire-frame website.png ">
+                <img src="./assests/images/wire-frame website.png" class="img-fluid rounded" alt="website-img">
+              </a>
+              <div class="external-link">
+                  <a href="https://yashvirotliwala.github.io/casino/" class="text-decoration-none" target="_blank">
+                    <span><i class="ri-external-link-line"></i></span>
+                  </a>
+              </div>
+                <div class="eye-link">
+                  <a href="./assests/images/wire-frame website.png" data-fancybox="gallery" class="text-decoration-none"
+                 >
+                    <span><i class="ri-eye-line"></i></span>
+                  </a>
+              </div>
+              <div class="img-text-portfolio d-flex justify-content-center">
+                <h5 class="img-hover-text text-uppercase fs-4 fw-bolder text-center">casinous</h5>
+              </div>
+              <div class="overlay"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="portfolio-item">
+            <div class="portfolio-img rounded position-relative">
+              <a href="./assests/images/prime-video.png">
+                <img src="./assests/images/prime-video.png" class="img-fluid" alt="website-img">
+              </a>
+              <div class="external-link">
+                <a href="https://yashvirotliwala.github.io/prime-video/" class="text-decoration-none" target="_blank">
+                <span><i class="ri-external-link-line"></i></span>
+              </a>
+              </div>
+              <div class="eye-link">
+                <a href="./assests/images/prime-video.png" data-fancybox="gallery" class="text-decoration-none"
+               >
+                  <span><i class="ri-eye-line"></i></span>
+                </a>
+            </div>
+            <div class="img-text-portfolio d-flex justify-content-center">
+              <h5 class="img-hover-text text-uppercase fs-4 fw-bolder text-center">prime-video</h5>
+            </div>
+              <div class="overlay"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row gx-3 gy-3">
+        <div class="col-lg-6 mb-4">
+          <div class="portfolio-item position-relative">
+            <div class="portfolio-img rounded position-relative">
+              <a href="./assests/images/netflix.png ">
+                <img src="./assests/images/netflix.png" class="img-fluid rounded" alt="website-img">
+              </a>
+              <div class="external-link">
+                  <a href="https://yashvirotliwala.github.io/netflix/" class="text-decoration-none" target="_blank">
+                    <span><i class="ri-external-link-line"></i></span>
+                  </a>
+              </div>
+                <div class="eye-link">
+                  <a href="./assests/images/netflix.png" data-fancybox="gallery" class="text-decoration-none"
+                 >
+                    <span><i class="ri-eye-line"></i></span>
+                  </a>
+              </div>
+              <div class="img-text-portfolio d-flex justify-content-center">
+                <h5 class="img-hover-text text-uppercase fs-4 fw-bolder text-center">netflix</h5>
+              </div>
+              <div class="overlay"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="portfolio-item">
+            <div class="portfolio-img rounded position-relative">
+              <a href="./assests/images/sandbox.png">
+                <img src="./assests/images/sandbox.png" class="img-fluid" alt="website-img">
+              </a>
+              <div class="external-link">
+                <a href="https://yashvirotliwala.github.io/sandbox/" class="text-decoration-none" target="_blank">
+                <span><i class="ri-external-link-line"></i></span>
+              </a>
+              </div>
+              <div class="eye-link">
+                <a href="./assests/images/sandbox.png" data-fancybox="gallery" class="text-decoration-none"
+               >
+                  <span><i class="ri-eye-line"></i></span>
+                </a>
+            </div>
+            <div class="img-text-portfolio d-flex justify-content-center">
+              <h5 class="img-hover-text text-uppercase fs-4 fw-bolder text-center">prime-video</h5>
+            </div>
+              <div class="overlay"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- testimonial-section -->
+  <section class="testimonial py-5" id="reviews">
+    <div class="container h-100">
+      <div class="position-relative d-flex flex-column justify-content-center align-items-center mb-5"
+        data-aos="fade-up" data-aos-duration="1500" data-aos-easing="linear">
+        <h2 class=" display-1 text-light mb-0 opacity-4 fw-bold text-center" data-aos="fade-up" data-aos-duration="2000"
+          data-aos-easing="linear">
+          TESTIMONIAL
+        </h2>
+        <p class="text-36  h2 position-absolute  mb-0">
+          Client Speak
+
+          <span class="heading-separator-line border-bottom border-3 border-primary d-block mx-auto"></span>
+        </p>
+      </div>
+      <div>
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide p-5">
+              <div class="silder-img d-flex align-items-center mt-auto mb-4">
+                <img class="img-fluid rounded-circle border d-inline-block w-auto" src="./assests/images/client-1.jpg"
+                  alt="">
+                <p class="ms-3 mb-0"><strong class="d-block text-dark fw-600">Divyaraj jain</strong> <span
+                    class="text-muted fw-500">User from Valtech</span></p>
+              </div>
+              <p class="text-dark fw-500 mb-4 text-start">"Delivered a complete web solution with clean code and great
+                UI. Communication was smooth and deadlines were always met. Highly recommended for full stack projects."
+              </p>
+              <span class="text-start d-flex justify-content-start">
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+              </span>
+            </div>
+            <div class="swiper-slide p-5">
+              <div class="silder-img d-flex align-items-center mt-auto mb-4">
+                <img class="img-fluid rounded-circle border d-inline-block w-auto" src="./assests/images/client-2.jpg"
+                  alt="">
+                <p class="ms-3 mb-0"><strong class="d-block text-dark fw-600">Jay Patel</strong> <span
+                    class="text-muted fw-500">User from Toptal</span></p>
+              </div>
+              <p class="text-dark fw-500 mb-4 text-start">“She was incredibly patient in explaining everything clearly,
+                addressing revisions promptly, and guiding us through the process. The final product exceeded
+                expectations.”</p>
+              <span class="text-start d-flex justify-content-start">
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+              </span>
+            </div>
+            <div class="swiper-slide p-5">
+              <div class="silder-img d-flex align-items-center mt-auto mb-4">
+                <img class="img-fluid rounded-circle border d-inline-block w-auto" src="./assests/images/client-3.jpg"
+                  alt="">
+                <p class="ms-3 mb-0"><strong class="d-block text-dark fw-600">Divyaraj jain</strong> <span
+                    class="text-muted fw-500">User from AKQA</span></p>
+              </div>
+              <p class="text-dark fw-500 mb-4 text-start">“Honestly the best experience I’ve had with a developer. Super
+                friendly, flexible with changes, and always quick to reply. They helped me tweak things even after
+                launch.”
+              </p>
+              <span class="text-start d-flex justify-content-start">
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+              </span>
+            </div>
+            <div class="swiper-slide p-5">
+              <div class="silder-img d-flex align-items-center mt-auto mb-4">
+                <img class="img-fluid rounded-circle border d-inline-block w-auto" src="./assests/images/client-1.jpg"
+                  alt="">
+                <p class="ms-3 mb-0"><strong class="d-block text-dark fw-600">Divyaraj jain</strong> <span
+                    class="text-muted fw-500">User from ScienceSoft </span></p>
+              </div>
+              <p class="text-dark fw-500 mb-4 text-start">I was extremely impressed with the full stack development
+                services provided. The developer built a robust backend and a smooth, responsive frontend that perfectly
+                met our business needs. "</p>
+              <span class="text-start d-flex justify-content-start">
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- contact-section -->
+  <section class="contact-section py-5" id="contact">
+    <div class="container">
+      <div class="position-relative d-flex flex-column justify-content-center align-items-center mb-5 "
+        data-aos="fade-up" data-aos-duration="1500" data-aos-easing="linear">
+        <h2 class="text display-1 text-light mb-0 opacity-4 fw-bold text-center">
+          CONTACT
+        </h2>
+        <p class="text-36 h2 position-absolute  mb-0" data-aos="fade-up" data-aos-duration="2000"
+          data-aos-easing="linear">
+          Get in Touch
+
+          <span class="heading-separator-line border-bottom border-3 border-primary d-block mx-auto"></span>
+        </p>
+      </div>
+
+      <div class="row gy-5 gx-3">
+        <div class="col-md-4 col-xl-3 order-md-1 order-2 text-md-start text-center">
+          <h2 class="mb-3 fs-5 fw-semibold text-uppercase">
+            address
+          </h2>
+          <div class="mb-3 fw-medium fs-5 text-secondary">Pioneer dreams,
+            <div class="text-secondary">Althan-vadod,</div>
+            Surat,India.
+          </div>
+          <p class="fs-6 fw-bolder text-secondary mb-1">
+            <span class="text-primary text-4 me-2"><i class="fas fa-phone"></i></span>8780980335
+          </p>
+          <p class="fs-6 fw-bolder text-secondary mb-1">
+            <span class="text-primary text-4 me-2"><i class="fas fa-fax"></i></span>(060) 555 545 555
+          </p>
+          <p class="fs-6 fw-bolder text-secondary mb-4">
+            <span class="text-primary text-4 me-2"><i class="fas fa-envelope"></i></span>yashvirotliwala26@gmail.com
+          </p>
+          <h2 class="mb-3 fs-5 fw-semibold text-uppercase">
+            follow me
+          </h2>
+          <div>
+            <ul class="list-unstyled d-flex justify-content-start gap-2 social-icons">
+              <li>
+                <i class="fab fa-dribbble"></i>
+              </li>
+              <li>
+                <i class="fab fa-twitter"></i>
+              </li>
+              <li>
+                <i class="fab fa-facebook-f"></i>
+              </li>
+              <li>
+                <i class="fab fa-google"></i>
+              </li>
+              <li>
+                <i class="fab fa-github"></i>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-8 col-xl-9 order-md-2 order-1">
+          <h2 class="mb-3 fs-5 text-uppercase fw-semibold">Send us a note</h2>
+
+          <form id="contact-form" action="" method="post">
+
+            <div class="row g-4">
+              <div class="col-xl-6">
+                <input name="name" type="text" class="form-control" required="" placeholder="Name">
+              </div>
+              <div class="col-xl-6">
+                <input name="email" type="email" class="form-control" required="" placeholder="Email">
+              </div>
+              <div class="">
+                <textarea name="form-message" class="form-control" rows="5" required=""
+                  placeholder="Tell us more about your needs........"></textarea>
+              </div>
+            </div>
+
+            <p class="text-center mt-4 mb-0">
+              <button id="submit-btn" class="btn btn-primary rounded-pill px-4 py-3 d-inline-flex" type="submit">Send
+                Message</button>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer-section -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 d-flex yashvi">
+          <p class="mb-3 text-1 fs-5">
+            Copyright © 2022 <a href="#hero" class="copyright text-decoration-none"> Yashvi</a> All Rights Reserved.
+          </p>
+        </div>
+        <div class="col-lg-6 terms">
+          <ul class="list-unstyled d-flex justify-content-end gap-3 position-relative">
+            <li class="divider">Terms & Policy</li>
+            <li class="dis">Disclaimer</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- js-link -->
+
+  <!-- bootstarp-bundel -->
+  <script src="./assests/js/bootstrap.bundle.min.js"></script>
+
+  <!-- swiper-js-link -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- animation-js-link(1) -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- animation-js-link(2) -->
+  <script>
+    AOS.init();
+  </script>
+
+  <!-- swiper slider -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 'auto',
+      spaceBetween: 30,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+  </script>
+
+  <!-- partial -->
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js'></script>
+
+</body>
+
+</html>

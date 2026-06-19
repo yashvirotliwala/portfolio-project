@@ -1,0 +1,103 @@
+/* XXL */
+@media (max-width:1400px){
+   
+}
+
+/* XL */
+@media (max-width:1200px){
+    .edu-img{
+        /* display: flex;
+        justify-content: center; */
+    }
+}
+
+
+
+/* LG */
+@media (max-width:992px){
+    
+    .edu-img{
+        /* display: flex;
+        justify-content: center; */
+        height: 600px;
+    }
+
+    .terms ul {
+        justify-content: center !important;
+    }
+
+    .yashvi{
+        justify-content: center;
+    }
+
+    .swiper-slide {
+        width: 100% !important;
+    }
+}
+
+/* MD */
+@media (max-width:768px){
+   
+    .edu-img{
+        /* display: flex;
+        justify-content: center; */
+        height: 500px;
+        width: 400px;
+    }
+
+    .social-icons {
+        justify-content:center !important ;
+    }
+    
+
+}
+
+/* SM */
+@media (max-width:576px){
+    
+}
+
+
+@media (max-width:435px) {
+   
+
+    .edu-img{
+        /* display: flex;
+        justify-content: center; */
+        height: 400px;
+        width: 250px;
+    }
+
+    @keyframes typing {
+        from {
+          width: 0;
+        }
+        to {
+          width: 15ch; 
+        }
+      }
+
+    .typewriter span {
+        font-size: 30px;
+    }
+
+
+}
+
+@media (max-width:397px) {
+    /* .text {
+        font-size: 65px !important;
+    }  */
+}
+
+
+/* 360 */
+@media (max-width:360px) {
+    
+}
+
+
+
+
+
+
